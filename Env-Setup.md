@@ -10,9 +10,9 @@
 ** in the virtual env:  
 -> set FLASK_APP="app.py"  
 -> set FLASK_ENV="development"  
--> flask run  
+-> python -m flask run  
 
 ** this seems setup var in global shell  
 PS C:\Users\16881\Desktop\coding\flask> set $env:FLASK_APP="flashcards.py"  
 PS C:\Users\16881\Desktop\coding\flask> set $env:FLASK_ENV = "development"  
-PS C:\Users\16881\Desktop\coding\flask> flask run   
+PS C:\Users\16881\Desktop\coding\flask> python -m flask run   
