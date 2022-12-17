@@ -6,6 +6,8 @@
 > in pycharm terminal, this is already activate the virtual Env
 * pip install flask
 
+### Output requirement file
+
 ### run the application
 ** in the virtual env:  
 -> set FLASK_APP="app.py"  
