@@ -18,3 +18,7 @@
 PS C:\Users\16881\Desktop\coding\flask> set $env:FLASK_APP="flashcards.py"  
 PS C:\Users\16881\Desktop\coding\flask> set $env:FLASK_ENV = "development"  
 PS C:\Users\16881\Desktop\coding\flask> python -m flask run   
+
+### list all endpoints:
+-> import app_name
+-> app_name.app.url_map <go>
